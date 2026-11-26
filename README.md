@@ -3,7 +3,7 @@ Portfólio de Evidências de Aprendizagem
 Portfólio web desenvolvido para documentar e apresentar a jornada prática, os registros fotográficos e os projetos práticos realizados ao longo das aulas.
 
 Acesso Rápido
-Visualizar projeto em produção ([https://seu-link-aqui.vercel.app](https://karen-portifolio-rvp-evidencias.vercel.app))
+Visualizar projeto em produção ([https://karen-portifolio-rvp-evidencias.vercel.app]https://karen-portifolio-rvp-evidencias.vercel.app))
 
 Visão Geral
 O projeto consiste em uma interface moderna e responsiva, estruturada para organizar evidências de aprendizado divididas cronologicamente por módulos/aulas, contando com recursos visuais dinâmicos e interações via JavaScript.
