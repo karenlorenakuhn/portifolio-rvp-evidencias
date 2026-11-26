@@ -4,7 +4,6 @@
 
 .fiel-slot { transition: transform 0.35s var(--ease-editorial); }
 
-/* sem JS/GSAP: tudo visível (nada é escondido por CSS) */
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
