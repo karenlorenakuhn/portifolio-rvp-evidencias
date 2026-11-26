@@ -1,0 +1,536 @@
+/* Seções: capa, lema, disciplina, aulas e conclusão */
+/* SEÇÃO 1: CAPA / HERO */
+.hero-fiel {
+  min-height: 92vh;
+  background-color: var(--wine);
+  color: var(--cream);
+  padding: 8.5rem 0 6rem;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.hero-shape-arch {
+  position: absolute;
+  top: -10%;
+  right: -8%;
+  width: 56vw;
+  height: 115%;
+  background-color: #481a14;
+  border-top-left-radius: 50%;
+  border-bottom-left-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-shape-orange-circle {
+  position: absolute;
+  top: 10%;
+  right: 5.5%;
+  width: clamp(280px, 34vw, 490px);
+  height: clamp(280px, 34vw, 490px);
+  background-color: var(--orange);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.hero-sub-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(244, 239, 230, 0.85);
+  margin-bottom: 1.5rem;
+}
+
+.hero-main-display {
+  font-family: var(--font-serif);
+  font-size: clamp(4.2rem, 8.8vw, 8.5rem);
+  font-weight: 400;
+  line-height: 0.94;
+  letter-spacing: -0.02em;
+  color: var(--cream);
+  position: relative;
+  z-index: 4;
+}
+
+.hero-main-display .italic-word {
+  font-style: italic;
+}
+
+.hero-cream-dot-overlay {
+  display: inline-block;
+  width: clamp(65px, 7.5vw, 110px);
+  height: clamp(65px, 7.5vw, 110px);
+  background-color: var(--cream);
+  border-radius: 50%;
+  vertical-align: middle;
+  margin-left: -2.6vw;
+  margin-top: -1.8vw;
+  position: relative;
+  z-index: 5;
+}
+
+/* SEÇÃO 2: LEMA & AUTORA */
+.motto-author-fiel {
+  background-color: var(--cream);
+  color: var(--black);
+  padding: 6rem 0 7rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.motto-shape-red-blob {
+  position: absolute;
+  bottom: 0;
+  left: -4%;
+  width: clamp(260px, 31vw, 430px);
+  height: 75%;
+  background-color: var(--red);
+  border-top-right-radius: 65%;
+  border-top-left-radius: 15%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.motto-shape-black-dot {
+  position: absolute;
+  top: 28%;
+  right: 2.5%;
+  width: clamp(58px, 6.2vw, 90px);
+  height: clamp(58px, 6.2vw, 90px);
+  background-color: var(--black);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.motto-shape-orange-semi-1 {
+  position: absolute;
+  bottom: 11%;
+  right: 15%;
+  width: clamp(160px, 18vw, 260px);
+  height: clamp(80px, 9vw, 130px);
+  background-color: var(--orange);
+  border-top-left-radius: 200px;
+  border-top-right-radius: 200px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.motto-shape-orange-semi-2 {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: clamp(200px, 22vw, 310px);
+  height: clamp(65px, 7.5vw, 105px);
+  background-color: var(--orange);
+  border-top-left-radius: 120px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.motto-headline {
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 6.4vw, 6.2rem);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.04;
+  color: var(--black);
+  margin-bottom: 3.5rem;
+  position: relative;
+  z-index: 3;
+}
+
+.motto-headline .orange-destinos {
+  color: var(--orange);
+}
+
+.author-meta-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(180px, 240px));
+  gap: 2.5rem;
+  padding-top: 2.2rem;
+  border-top: 1px solid rgba(20, 17, 16, 0.14);
+  position: relative;
+  z-index: 3;
+}
+
+.meta-item-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(20, 17, 16, 0.55);
+  margin-bottom: 0.35rem;
+}
+
+.meta-item-val {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--black);
+}
+
+.role-hint {
+  margin-top: 3rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--cream);
+  position: relative;
+  z-index: 3;
+}
+
+/* SEÇÃO 3: APRESENTAÇÃO DA DISCIPLINA */
+.discipline-fiel {
+  background-color: var(--cream);
+  color: var(--black);
+  padding: 6rem 0 9rem;
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid rgba(20, 17, 16, 0.08);
+}
+
+.disc-fiel-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 5rem;
+  align-items: start;
+}
+
+.disc-big-statement {
+  font-family: var(--font-serif);
+  font-size: clamp(2.6rem, 4.6vw, 4.5rem);
+  font-weight: 400;
+  line-height: 1.06;
+  color: var(--black);
+  margin-bottom: 4.5rem;
+}
+
+.textured-pillars-cluster {
+  position: relative;
+  height: 360px;
+  max-width: 520px;
+}
+
+.pillar-circle-orange {
+  position: absolute;
+  bottom: -40px;
+  left: 0;
+  width: 260px;
+  height: 340px;
+  border-top-left-radius: 140px;
+  border-top-right-radius: 140px;
+  background-color: var(--orange);
+  background-image: repeating-linear-gradient(
+    -15deg,
+    rgba(139, 35, 22, 0.32) 0px,
+    rgba(139, 35, 22, 0.32) 8px,
+    transparent 8px,
+    transparent 16px
+  );
+  display: flex;
+  align-items: flex-end;
+  padding: 2rem;
+}
+
+.pillar-circle-orange span {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.55rem;
+  color: var(--cream);
+}
+
+.pillar-circle-wine {
+  position: absolute;
+  top: 30px;
+  left: 225px;
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  background-color: var(--wine);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(20, 17, 16, 0.38) 0px,
+    rgba(20, 17, 16, 0.38) 9px,
+    transparent 9px,
+    transparent 18px
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.18);
+}
+
+.pillar-circle-wine span {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.65rem;
+  color: var(--cream);
+}
+
+.pillar-circle-black {
+  position: absolute;
+  bottom: -60px;
+  left: 165px;
+  width: 240px;
+  height: 130px;
+  border-top-left-radius: 140px;
+  border-top-right-radius: 140px;
+  background-color: var(--black);
+  background-image: radial-gradient(rgba(244, 239, 230, 0.55) 1.5px, transparent 1.5px);
+  background-size: 12px 12px;
+}
+
+.disc-right-text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 2vw, 1.75rem);
+  line-height: 1.42;
+  color: var(--black);
+  margin-bottom: 3rem;
+}
+
+.disc-objectives-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 1.2rem;
+}
+
+.disc-objectives-list {
+  list-style: none;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.disc-objectives-list li {
+  padding-left: 1.4rem;
+  position: relative;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: rgba(20, 17, 16, 0.88);
+}
+
+.disc-objectives-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55rem;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--orange);
+}
+
+/* SEÇÃO 4: AULAS (01 A 06) */
+.aula-section-fiel {
+  padding: 7rem 0 8rem;
+  position: relative;
+  overflow: clip; /* clip (e não hidden) para o celular poder ficar fixo na rolagem */
+}
+
+.bg-wine { background-color: var(--wine); color: var(--cream); }
+.bg-red { background-color: var(--red); color: var(--cream); }
+.bg-cream { background-color: var(--cream); color: var(--black); }
+
+.aula-top-split {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 4.5rem;
+  align-items: start;
+  margin-bottom: 5.5rem;
+}
+
+.aula-giant-num {
+  font-family: var(--font-serif);
+  font-size: clamp(8.5rem, 16vw, 15.5rem);
+  font-weight: 700;
+  line-height: 0.78;
+  color: var(--orange);
+  letter-spacing: -0.04em;
+  margin-bottom: 1.2rem;
+}
+
+.bg-red .aula-giant-num { color: var(--cream); }
+.bg-cream .aula-giant-num { color: var(--red); }
+
+.aula-date-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid rgba(244, 239, 230, 0.35);
+  padding: 0.4rem 1.1rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.bg-cream .aula-date-pill {
+  border-color: rgba(20, 17, 16, 0.35);
+}
+
+.aula-date-pill::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--orange);
+}
+
+.aula-heading-fiel {
+  font-family: var(--font-serif);
+  font-size: clamp(2.4rem, 4.2vw, 3.8rem);
+  font-weight: 400;
+  line-height: 1.08;
+  margin-bottom: 0.9rem;
+}
+
+.aula-subtitle-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.15rem;
+  opacity: 0.8;
+}
+
+.aula-right-stack h3 {
+  font-family: var(--font-serif);
+  font-size: 1.85rem;
+  font-weight: 400;
+  margin-bottom: 0.9rem;
+}
+
+.aula-right-stack p {
+  font-size: 1.02rem;
+  line-height: 1.75;
+  opacity: 0.9;
+  margin-bottom: 1.5rem;
+}
+
+.aula-right-bullets {
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.aula-right-bullets li {
+  padding-left: 1.3rem;
+  position: relative;
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.aula-right-bullets li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--orange);
+}
+
+.bg-red .aula-right-bullets li::before { color: var(--cream); }
+
+.notes-cream-card {
+  background-color: var(--cream);
+  color: var(--black);
+  padding: 2.5rem 2.8rem;
+  border-top-left-radius: 36px;
+  border-bottom-right-radius: 36px;
+  margin-top: 2rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.bg-cream .notes-cream-card {
+  background-color: var(--wine);
+  color: var(--cream);
+}
+
+.notes-cream-card h4 {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.6rem;
+  font-weight: 400;
+  margin-bottom: 0.8rem;
+}
+
+.notes-cream-card p {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  margin-bottom: 0;
+}
+/* SEÇÃO DE CONCLUSÃO */
+.conclusao-fiel {
+  background-color: var(--wine-deep);
+  color: var(--cream);
+  padding: 9rem 0 7rem;
+  text-align: center;
+}
+
+.conclusao-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+  max-width: 900px;
+  margin: 2.5rem auto 3.5rem;
+}
+
+.conclusao-pills span {
+  border: 1px solid rgba(244, 239, 230, 0.3);
+  padding: 0.6rem 1.35rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+}
+
+.conclusao-quote-big {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  color: var(--orange);
+  margin: 3.5rem 0;
+  line-height: 1.05;
+}
+
+/* Fundos adicionais usando a mesma paleta */
+.bg-deep { background-color: var(--wine-deep); color: var(--cream); }
+
+/* Aulas sem conteúdo (01, 06, 07): composição mínima */
+.aula-minimal { padding: 5rem 0 5.5rem; }
+.aula-minimal .container {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem 4rem;
+}
+.aula-minimal .aula-giant-num { margin-bottom: 0; }
+.aula-minimal .aula-date-pill { margin-bottom: 1rem; }
+.aula-obs {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  line-height: 1.15;
+}
+
+/* Aula 10: encerramento com mais espaço */
+.aula-final .aula-top-split { margin-bottom: 4rem; }
+.aula-final .aula-right-stack p { font-size: 1.12rem; line-height: 1.85; }
+.aula-final .aula-giant-num { color: var(--cream); opacity: 0.95; }
+
+.conclusao-fiel .conclusao-assinatura {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(244, 239, 230, 0.15);
+}
+.conclusao-fiel .conclusao-quote-big { font-size: clamp(3.2rem, 9vw, 8rem); }
+.conclusao-fiel .conclusao-texto {
+  max-width: 740px; margin: 0 auto; font-size: 1.08rem; line-height: 1.8; opacity: 0.9;
+}
+.conclusao-fiel .conclusao-heading { max-width: 860px; margin: 0 auto 1.8rem; }
+.conclusao-fiel .galeria-kicker { color: var(--orange); }

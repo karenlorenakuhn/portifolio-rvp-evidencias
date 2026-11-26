@@ -1,0 +1,19 @@
+/* Animações e movimento reduzido */
+.hero-shape-arch, .hero-shape-orange-circle, .motto-shape-red-blob,
+.motto-shape-orange-semi-1, .motto-shape-orange-semi-2 { will-change: transform; }
+
+.fiel-slot { transition: transform 0.35s var(--ease-editorial); }
+
+/* sem JS/GSAP: tudo visível (nada é escondido por CSS) */
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .fiel-slot:hover, .btn-add-fotos-pill:hover, .dinamica-word-btn:hover { transform: none; }
+  .dinamica-phone-section { min-height: auto; }
+  .dinamica-sticky { position: static; min-height: 0; padding: 3rem 0; }
+}

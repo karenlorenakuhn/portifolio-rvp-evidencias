@@ -1,0 +1,14 @@
+/* Tipografia — ajustes finos (famílias definidas em variables.css) */
+h1, h2, h3, .aula-heading-fiel, .galeria-title-fiel, .dinamica-title {
+  text-wrap: balance;
+}
+p, li { text-wrap: pretty; }
+.aula-right-stack h3.sub {
+  font-size: 1.45rem;
+  margin: 2rem 0 0.7rem;
+  font-style: italic;
+}
+.aula-right-stack h3.sub-q {
+  font-size: 1.3rem;
+  margin: 1.6rem 0 0.9rem;
+}

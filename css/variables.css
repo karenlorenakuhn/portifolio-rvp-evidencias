@@ -1,0 +1,16 @@
+/* Variáveis — paleta e fontes do portfólio */
+:root {
+  --wine: #381410;
+  --wine-deep: #2a0e0b;
+  --red: #8b2316;
+  --orange: #df4b13;
+  --cream: #f4efe6;
+  --cream-warm: #eae1d2;
+  --black: #141110;
+  --white: #ffffff;
+
+  --font-serif: 'Playfair Display', 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', 'DM Sans', -apple-system, sans-serif;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

@@ -1,0 +1,159 @@
+/* Smartphone interativo (Aula 04) */
+/* DINÂMICA INTERATIVA SMARTPHONE (Aula 03) */
+.dinamica-phone-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  margin: 4rem 0 6rem;
+  padding: 3rem 0;
+}
+
+.dinamica-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  opacity: 0.75;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.dinamica-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.8rem, 4.8vw, 4.4rem);
+  font-weight: 400;
+  line-height: 1.05;
+  margin-bottom: 2.2rem;
+}
+
+.dinamica-word-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.dinamica-word-btn {
+  background: none;
+  border: none;
+  text-align: left;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(2rem, 3.2vw, 2.8rem);
+  color: rgba(244, 239, 230, 0.35);
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.dinamica-word-btn:hover,
+.dinamica-word-btn.active {
+  color: var(--orange);
+  transform: translateX(10px);
+}
+
+.iphone-fiel-frame {
+  width: 310px;
+  height: 620px;
+  margin: 0 auto;
+  background-color: #120e0d;
+  border-radius: 48px;
+  padding: 13px;
+  box-shadow: 0 35px 75px rgba(0, 0, 0, 0.65), inset 0 0 0 2px #362b28;
+  position: relative;
+}
+
+.iphone-fiel-screen {
+  width: 100%;
+  height: 100%;
+  background-color: var(--red);
+  border-radius: 36px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  transition: background-color 0.45s ease;
+}
+
+.iphone-dynamic-island {
+  position: absolute;
+  top: 18px;
+  width: 92px;
+  height: 22px;
+  background-color: #120e0d;
+  border-radius: 999px;
+}
+
+.iphone-word-main {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 3rem;
+  color: var(--cream);
+  margin-bottom: 0.4rem;
+}
+
+.iphone-word-sub {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--cream);
+  opacity: 0.9;
+}
+
+.iphone-word-note {
+  margin-top: 1.4rem;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: rgba(244, 239, 230, 0.88);
+  max-width: 220px;
+}
+
+/* Celular fixo durante a rolagem (sincronizado com o ScrollTrigger) */
+.dinamica-phone-section {
+  display: block;
+  min-height: 230vh;
+  margin: 3rem 0 4rem;
+  padding: 0;
+}
+.dinamica-sticky {
+  position: sticky;
+  top: 0;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+.iphone-fiel-screen { overflow: hidden; }
+.iphone-fiel-screen > *:not(.iphone-photos) { position: relative; z-index: 2; }
+.iphone-dynamic-island { position: absolute !important; z-index: 4 !important; }
+.iphone-photos { position: absolute; inset: 0; z-index: 0; border-radius: inherit; }
+.iphone-photos img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; opacity: 0; transition: opacity 0.6s ease;
+}
+.iphone-photos img.on { opacity: 1; }
+.iphone-screen-shade {
+  position: absolute; inset: 0; z-index: 1; border-radius: inherit;
+  background: linear-gradient(0deg, rgba(20,17,16,0.88), rgba(20,17,16,0.62));
+  opacity: 0; transition: opacity 0.5s ease; pointer-events: none;
+}
+.iphone-fiel-screen.has-photo .iphone-screen-shade { opacity: 1; }
+.iphone-slot-hint {
+  position: absolute !important;
+  bottom: 1.1rem; left: 1rem; right: 1rem;
+  font-size: 0.56rem; letter-spacing: 0.12em; text-transform: uppercase;
+  opacity: 0.7; text-align: center; z-index: 2;
+  word-break: break-all;
+}
+.iphone-fiel-screen.has-photo .iphone-slot-hint { display: none; }
+.dinamica-word-btn:focus-visible { outline-offset: 6px; }
+
+/* legibilidade do texto sobre as fotos do celular */
+.iphone-fiel-screen.has-photo .iphone-word-main,
+.iphone-fiel-screen.has-photo .iphone-word-sub,
+.iphone-fiel-screen.has-photo .iphone-word-note { text-shadow: 0 1px 6px rgba(0,0,0,0.85), 0 0 18px rgba(0,0,0,0.6); }
+.iphone-fiel-screen.has-photo .iphone-word-note { color: var(--cream); opacity: 1; }
